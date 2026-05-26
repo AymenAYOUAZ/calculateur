@@ -1,2 +1,2 @@
-def calculer_tva(prix_ht, float): -> float:
-                return prix_ht * 1.20
+def calculer_tva(prix_ht, taux_tva):
+    return prix_ht * (1 + taux_tva / 100)
